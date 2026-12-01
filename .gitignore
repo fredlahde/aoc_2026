@@ -1,0 +1,7 @@
+.zig-cache/
+zig-out/
+
+# Advent of Code inputs must not be published
+input.txt
+.aoc-session
+.DS_Store
